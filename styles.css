@@ -1,0 +1,52 @@
+:root {
+  --bg: #121212;
+  --text: #e0e0e0;
+  --btn-bg: #1f1f1f;
+  --btn-text: #ffffff;
+  --btn-border: #333;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font‑family: Arial, sans‑serif;
+}
+
+.header {
+  padding: 20px;
+  text‑align: center;
+}
+
+.container {
+  padding: 1rem;
+}
+
+.btn {
+  margin: .5rem;
+  padding: .7rem 1.2rem;
+  background: var(--btn-bg);
+  border: 1px solid var(--btn-border);
+  color: var(--btn-text);
+  font‑size: 1rem;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #272727;
+}
+
+#output {
+  margin‑top: 1rem;
+  font‑size: 1rem;
+}
+
+@media (max‑width: 600px) {
+  .btn {
+    width: 100%;
+  }
+}
